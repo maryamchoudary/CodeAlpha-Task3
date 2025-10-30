@@ -1,0 +1,171 @@
+{
+  "language": "English",
+  "tts_code": "en-US",
+  "lessons": [
+    {
+      "title": "Basics",
+      "items": [
+        {
+          "word": "Hello",
+          "translation": "Hello",
+          "example": "Hello!"
+        },
+        {
+          "word": "Thank you",
+          "translation": "Thank you",
+          "example": "Thank you!"
+        },
+        {
+          "word": "Goodbye",
+          "translation": "Goodbye",
+          "example": "Goodbye!"
+        },
+        {
+          "word": "Please",
+          "translation": "Please",
+          "example": "Please sit."
+        },
+        {
+          "word": "Yes",
+          "translation": "Yes",
+          "example": "Yes, sure."
+        },
+        {
+          "word": "No",
+          "translation": "No",
+          "example": "No, thanks."
+        },
+        {
+          "word": "Excuse me",
+          "translation": "Excuse me",
+          "example": "Excuse me."
+        },
+        {
+          "word": "Sorry",
+          "translation": "Sorry",
+          "example": "Sorry for that."
+        },
+        {
+          "word": "Help",
+          "translation": "Help",
+          "example": "I need help."
+        },
+        {
+          "word": "Good morning",
+          "translation": "Good morning",
+          "example": "Good morning!"
+        }
+      ]
+    },
+    {
+      "title": "Food",
+      "items": [
+        {
+          "word": "Water",
+          "translation": "Water",
+          "example": "I want water."
+        },
+        {
+          "word": "Bread",
+          "translation": "Bread",
+          "example": "Fresh bread."
+        },
+        {
+          "word": "Rice",
+          "translation": "Rice",
+          "example": "Rice and curry."
+        },
+        {
+          "word": "Apple",
+          "translation": "Apple",
+          "example": "An apple a day."
+        },
+        {
+          "word": "Milk",
+          "translation": "Milk",
+          "example": "I drink milk."
+        },
+        {
+          "word": "Tea",
+          "translation": "Tea",
+          "example": "Tea with sugar."
+        },
+        {
+          "word": "Coffee",
+          "translation": "Coffee",
+          "example": "I like coffee."
+        },
+        {
+          "word": "Egg",
+          "translation": "Egg",
+          "example": "Boiled egg."
+        },
+        {
+          "word": "Chicken",
+          "translation": "Chicken",
+          "example": "Grilled chicken."
+        },
+        {
+          "word": "Salt",
+          "translation": "Salt",
+          "example": "Add salt."
+        }
+      ]
+    },
+    {
+      "title": "Travel",
+      "items": [
+        {
+          "word": "Airport",
+          "translation": "Airport",
+          "example": "Meet me at the airport."
+        },
+        {
+          "word": "Ticket",
+          "translation": "Ticket",
+          "example": "Buy a ticket."
+        },
+        {
+          "word": "Hotel",
+          "translation": "Hotel",
+          "example": "The hotel is near."
+        },
+        {
+          "word": "Train",
+          "translation": "Train",
+          "example": "Take the train."
+        },
+        {
+          "word": "Bus",
+          "translation": "Bus",
+          "example": "Bus stop is here."
+        },
+        {
+          "word": "Passport",
+          "translation": "Passport",
+          "example": "Show your passport."
+        },
+        {
+          "word": "Luggage",
+          "translation": "Luggage",
+          "example": "Watch your luggage."
+        },
+        {
+          "word": "Map",
+          "translation": "Map",
+          "example": "Open the map."
+        },
+        {
+          "word": "Taxi",
+          "translation": "Taxi",
+          "example": "Call a taxi."
+        },
+        {
+          "word": "Station",
+          "translation": "Station",
+          "example": "Train station."
+        }
+      ]
+    }
+  ]
+}

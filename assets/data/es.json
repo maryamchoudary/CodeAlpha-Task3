@@ -1,0 +1,171 @@
+{
+  "language": "Spanish",
+  "tts_code": "es-ES",
+  "lessons": [
+    {
+      "title": "Basics",
+      "items": [
+        {
+          "word": "Hola",
+          "translation": "Hello",
+          "example": "¡Hola!"
+        },
+        {
+          "word": "Gracias",
+          "translation": "Thank you",
+          "example": "Gracias por tu ayuda."
+        },
+        {
+          "word": "Adiós",
+          "translation": "Goodbye",
+          "example": "Adiós."
+        },
+        {
+          "word": "Por favor",
+          "translation": "Please",
+          "example": "Una mesa, por favor."
+        },
+        {
+          "word": "Sí",
+          "translation": "Yes",
+          "example": "Sí, claro."
+        },
+        {
+          "word": "No",
+          "translation": "No",
+          "example": "No, gracias."
+        },
+        {
+          "word": "Perdón",
+          "translation": "Excuse me",
+          "example": "Perdón."
+        },
+        {
+          "word": "Lo siento",
+          "translation": "Sorry",
+          "example": "Lo siento."
+        },
+        {
+          "word": "Ayuda",
+          "translation": "Help",
+          "example": "Necesito ayuda."
+        },
+        {
+          "word": "Buenos días",
+          "translation": "Good morning",
+          "example": "Buenos días."
+        }
+      ]
+    },
+    {
+      "title": "Food",
+      "items": [
+        {
+          "word": "Agua",
+          "translation": "Water",
+          "example": "Quiero agua."
+        },
+        {
+          "word": "Pan",
+          "translation": "Bread",
+          "example": "Pan fresco."
+        },
+        {
+          "word": "Arroz",
+          "translation": "Rice",
+          "example": "Arroz con pollo."
+        },
+        {
+          "word": "Manzana",
+          "translation": "Apple",
+          "example": "Una manzana."
+        },
+        {
+          "word": "Leche",
+          "translation": "Milk",
+          "example": "Bebo leche."
+        },
+        {
+          "word": "Té",
+          "translation": "Tea",
+          "example": "Té con azúcar."
+        },
+        {
+          "word": "Café",
+          "translation": "Coffee",
+          "example": "Me gusta el café."
+        },
+        {
+          "word": "Huevo",
+          "translation": "Egg",
+          "example": "Huevo duro."
+        },
+        {
+          "word": "Pollo",
+          "translation": "Chicken",
+          "example": "Pollo asado."
+        },
+        {
+          "word": "Sal",
+          "translation": "Salt",
+          "example": "Añade sal."
+        }
+      ]
+    },
+    {
+      "title": "Travel",
+      "items": [
+        {
+          "word": "Aeropuerto",
+          "translation": "Airport",
+          "example": "Nos vemos en el aeropuerto."
+        },
+        {
+          "word": "Billete",
+          "translation": "Ticket",
+          "example": "Compra un billete."
+        },
+        {
+          "word": "Hotel",
+          "translation": "Hotel",
+          "example": "El hotel está cerca."
+        },
+        {
+          "word": "Tren",
+          "translation": "Train",
+          "example": "Toma el tren."
+        },
+        {
+          "word": "Autobús",
+          "translation": "Bus",
+          "example": "Parada de autobús."
+        },
+        {
+          "word": "Pasaporte",
+          "translation": "Passport",
+          "example": "Muestra tu pasaporte."
+        },
+        {
+          "word": "Equipaje",
+          "translation": "Luggage",
+          "example": "Cuida tu equipaje."
+        },
+        {
+          "word": "Mapa",
+          "translation": "Map",
+          "example": "Abre el mapa."
+        },
+        {
+          "word": "Taxi",
+          "translation": "Taxi",
+          "example": "Llama a un taxi."
+        },
+        {
+          "word": "Estación",
+          "translation": "Station",
+          "example": "Estación de tren."
+        }
+      ]
+    }
+  ]
+}

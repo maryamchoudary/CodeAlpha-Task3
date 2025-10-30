@@ -1,0 +1,171 @@
+{
+  "language": "Urdu",
+  "tts_code": "ur-PK",
+  "lessons": [
+    {
+      "title": "Basics",
+      "items": [
+        {
+          "word": "السلام علیکم",
+          "translation": "Hello",
+          "example": "السلام علیکم!"
+        },
+        {
+          "word": "شکریہ",
+          "translation": "Thank you",
+          "example": "آپ کا شکریہ۔"
+        },
+        {
+          "word": "خدا حافظ",
+          "translation": "Goodbye",
+          "example": "خدا حافظ۔"
+        },
+        {
+          "word": "براہ مہربانی",
+          "translation": "Please",
+          "example": "براہ مہربانی بیٹھ جائیں۔"
+        },
+        {
+          "word": "ہاں",
+          "translation": "Yes",
+          "example": "ہاں، بالکل۔"
+        },
+        {
+          "word": "نہیں",
+          "translation": "No",
+          "example": "نہیں، شکریہ۔"
+        },
+        {
+          "word": "معاف کیجیے",
+          "translation": "Excuse me",
+          "example": "معاف کیجیے۔"
+        },
+        {
+          "word": "معذرت",
+          "translation": "Sorry",
+          "example": "معذرت چاہتا ہوں۔"
+        },
+        {
+          "word": "مدد",
+          "translation": "Help",
+          "example": "مدد کریں۔"
+        },
+        {
+          "word": "صبح بخیر",
+          "translation": "Good morning",
+          "example": "صبح بخیر۔"
+        }
+      ]
+    },
+    {
+      "title": "Food",
+      "items": [
+        {
+          "word": "پانی",
+          "translation": "Water",
+          "example": "مجھے پانی چاہیے۔"
+        },
+        {
+          "word": "روٹی",
+          "translation": "Bread",
+          "example": "گرم روٹی۔"
+        },
+        {
+          "word": "چاول",
+          "translation": "Rice",
+          "example": "چاول اور سالن۔"
+        },
+        {
+          "word": "سیب",
+          "translation": "Apple",
+          "example": "ایک سیب روزانہ۔"
+        },
+        {
+          "word": "دودھ",
+          "translation": "Milk",
+          "example": "میں دودھ پیتا ہوں۔"
+        },
+        {
+          "word": "چائے",
+          "translation": "Tea",
+          "example": "چائے میں شکر۔"
+        },
+        {
+          "word": "کافی",
+          "translation": "Coffee",
+          "example": "مجھے کافی پسند ہے۔"
+        },
+        {
+          "word": "انڈہ",
+          "translation": "Egg",
+          "example": "ابلا ہوا انڈہ۔"
+        },
+        {
+          "word": "مرغی",
+          "translation": "Chicken",
+          "example": "بھنی ہوئی مرغی۔"
+        },
+        {
+          "word": "نمک",
+          "translation": "Salt",
+          "example": "نمک ڈالیں۔"
+        }
+      ]
+    },
+    {
+      "title": "Travel",
+      "items": [
+        {
+          "word": "ہوائی اڈہ",
+          "translation": "Airport",
+          "example": "ہوائی اڈے پر ملتے ہیں۔"
+        },
+        {
+          "word": "ٹکٹ",
+          "translation": "Ticket",
+          "example": "ٹکٹ خریدیں۔"
+        },
+        {
+          "word": "ہوٹل",
+          "translation": "Hotel",
+          "example": "ہوٹل قریب ہے۔"
+        },
+        {
+          "word": "ٹرین",
+          "translation": "Train",
+          "example": "ٹرین لیں۔"
+        },
+        {
+          "word": "بس",
+          "translation": "Bus",
+          "example": "بس اسٹاپ یہاں ہے۔"
+        },
+        {
+          "word": "پاسپورٹ",
+          "translation": "Passport",
+          "example": "پاسپورٹ دکھائیں۔"
+        },
+        {
+          "word": "سامان",
+          "translation": "Luggage",
+          "example": "سامن دیکھ بھال کریں۔"
+        },
+        {
+          "word": "نقشہ",
+          "translation": "Map",
+          "example": "نقشہ کھولیں۔"
+        },
+        {
+          "word": "ٹیکسی",
+          "translation": "Taxi",
+          "example": "ٹیکسی بلاؤ۔"
+        },
+        {
+          "word": "اسٹیشن",
+          "translation": "Station",
+          "example": "ٹرین اسٹیشن۔"
+        }
+      ]
+    }
+  ]
+}
